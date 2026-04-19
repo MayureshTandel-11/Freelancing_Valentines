@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Memories Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="prefetch" href="feelings.html">
+  <style>
+    .image-bg-card {
+    position: relative;
+    overflow: hidden; /* Keeps the pseudo-element inside the rounded corners */
+    z-index: 1;
+  }
+
+  /* The transparent background image */
+  .image-bg-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Replace with your transparent pattern or image */
+    background-image: url('assests/your-transparent-pattern.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.15; /* Adjust this to make it more or less subtle */
+    z-index: -1; /* Places the image behind the text */
+  }
+
+  /* Ensures text stays sharp and readable above the background */
+  .timeline-date, .timeline-text {
+    position: relative;
+    z-index: 2;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  }
+</style>
+</head>
+<body class="page-memories">
+  <div class="gradient-bg gradient-memories"></div>
+  <div class="floating-elements memories-hearts" id="floatingElements"></div>
+
+  <!-- Music toggle - clearly visible, elegant -->
+  <button class="music-toggle music-toggle-memories" id="musicToggle" aria-label="Toggle background music">
+    <span class="music-icon" id="musicIcon">🎵</span>
+    <span class="music-label">Music</span>
+  </button>
+  <audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="memories-container">
+    <header class="memories-header">
+      <h1 class="memories-title">Our Memories Together</h1>
+    </header>
+
+    <div class="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <article class="timeline-node timeline-node-left" data-timeline>
+  <div class="timeline-parallax-wrap">
+    <div class="timeline-node-content glass-card image-bg-card">
+      <span class="timeline-date">The First Hello</span>
+      <p class="timeline-text">
+        The moment we first met, something in my heart said: this is the beginning of something beautiful.
+      </p>
+
+      <div class="timeline-image-wrapper">
+        <img
+          src="assests/image.jpeg"
+          alt="Valentine Memory"
+          style="width: 50%; height: auto; display: block; margin: 0 auto; border-radius: 8px;"
+        >
+      </div>
+    </div>
+  </div>
+  <div class="timeline-dot" aria-hidden="true"></div>
+</article>
+      <article class="timeline-node timeline-node-right" data-timeline>
+        <div class="timeline-parallax-wrap">
+          <div class="timeline-node-content glass-card">
+          <span class="timeline-date">Our First Adventure</span>
+          <p class="timeline-text">Every journey with you feels like discovering the world for the first time. You make everything new again.</p>
+          <img
+                  src="assests/image.jpeg"
+                  alt="Valentine Memory"
+                  style="width: 100%; height: auto; display: block; margin: 0 auto;"
+                >
+              </div>
+          </div>
+        </div>
+        <div class="timeline-dot" aria-hidden="true"></div>
+      </article>
+
+      <article class="timeline-node timeline-node-left" data-timeline>
+        <div class="timeline-parallax-wrap">
+          <div class="timeline-node-content glass-card">
+          <span class="timeline-date">Quiet Moments</span>
+          <p class="timeline-text">Some of my favorite memories are the quiet ones—just us, nowhere to be, everything we need right here.</p>
+          <img
+                  src="assests/image.jpeg"
+                  alt="Valentine Memory"
+                  style="width: 100%; height: auto; display: block; margin: 0 auto;"
+                >
+              </div>
+        </div>
+        </div>
+        <div class="timeline-dot" aria-hidden="true"></div>
+      </article>
+
+      <article class="timeline-node timeline-node-right" data-timeline>
+        <div class="timeline-parallax-wrap">
+          <div class="timeline-node-content glass-card">
+          <span class="timeline-date">Laughter & Joy</span>
+          <p class="timeline-text">Your laugh is my favorite sound. I collect these moments like treasures.</p>
+          <img
+                  src="assests/image.jpeg"
+                  alt="Valentine Memory"
+                  style="width: 100%; height: auto; display: block; margin: 0 auto;"
+                >
+              </div>
+          </div>
+        </div>
+        <div class="timeline-dot" aria-hidden="true"></div>
+      </article>
+
+      <article class="timeline-node timeline-node-left" data-timeline>
+        <div class="timeline-parallax-wrap">
+          <div class="timeline-node-content glass-card">
+            <span class="timeline-date">Today</span>
+            <p class="timeline-text">And every moment led me here… to you.</p>
+            <img
+                  src="assests/image.jpeg"
+                  alt="Valentine Memory"
+                  style="width: 100%; height: auto; display: block; margin: 0 auto;"
+                >
+              </div>
+          </div>
+        </div>
+        <div class="timeline-dot timeline-dot-last" aria-hidden="true"></div>
+      </article>
+    </div>
+
+    <p class="timeline-end-message">And every moment led me here…</p>
+
+    <section class="memories-cta">
+      <button class="cta-button" id="memoriesToFeelings" data-next="feelings.html">
+        How You Make Me Feel
+      </button>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

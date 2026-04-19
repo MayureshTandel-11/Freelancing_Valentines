@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="prefetch" href="memories.html">
+</head>
+<body class="page-story">
+  <div class="gradient-bg gradient-story"></div>
+  <div class="floating-elements" id="floatingElements"></div>
+
+  <!-- Music toggle -->
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">Music</span>
+  </button>
+  <audio id="bgMusic" loop>
+    <!-- Placeholder - add your romantic instrumental MP3 URL -->
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="story-container">
+    <header class="story-header">
+      <h1 class="story-title">Our Story</h1>
+    </header>
+
+    <section class="story-section" data-scroll>
+      <div class="story-card glass-card">
+        <p class="story-text">Every moment with you feels like coming home.</p>
+      </div>
+    </section>
+
+    <section class="story-section" data-scroll>
+      <div class="story-card glass-card">
+        <p class="story-text">Your smile is the light I never knew I was looking for.</p>
+      </div>
+    </section>
+
+    <section class="story-section" data-scroll>
+      <div class="story-card glass-card">
+        <p class="story-text">In your presence, the world feels softer, brighter, more beautiful.</p>
+      </div>
+    </section>
+
+    <section class="story-section" data-scroll>
+      <div class="story-card glass-card">
+        <p class="story-text">You make ordinary moments feel extraordinary.</p>
+      </div>
+    </section>
+
+    <section class="story-section" data-scroll>
+      <div class="story-card glass-card">
+        <p class="story-text">And every chapter with you is my favorite.</p>
+      </div>
+    </section>
+
+    <section class="story-cta">
+      <button class="cta-button" id="storyToMemories" data-next="memories.html">
+        Our Memories Together
+      </button>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

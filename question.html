@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine? 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-question">
+  <div class="spotlight-overlay"></div>
+  <div class="gradient-bg gradient-question"></div>
+
+  <!-- Confetti container (hidden until YES click) -->
+  <div class="confetti-container" id="confettiContainer"></div>
+
+  <main class="question-content" id="questionMain">
+    <h1 class="question-title">Will you be my Valentine? <span class="heart-icon">💖</span></h1>
+
+    <div class="button-group">
+      <button class="cta-button yes-button heartbeat-glow" id="yesButton">
+        Yes
+      </button>
+      <button class="no-button" id="noButton">
+        No
+      </button>
+    </div>
+  </main>
+
+  <!-- Success state (hidden until YES click) -->
+  <div class="success-overlay" id="successOverlay">
+    <h2 class="success-title">You just made this moment perfect ❤️</h2>
+    <div class="love-letter cta-hidden" id="loveLetter">
+      <p>My dearest,</p>
+      <p>From the moment you said yes, my heart has been overflowing with joy. You are the most beautiful part of my story, and I can't wait to write so many more chapters with you.</p>
+      <p>Happy Valentine's Day, my love. Forever yours. 💕</p>
+    </div>
+  </div>
+
+  <!-- Teasing message for NO click (edge case) -->
+  <div class="tease-overlay" id="teaseOverlay">
+    <p class="tease-message">Hey… that wasn't part of the plan 😜</p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
